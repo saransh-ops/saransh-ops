@@ -1,36 +1,57 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Saransh Gupta
-======================================================================================================================================
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Saransh%20Gupta&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Developer&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
 
-Developer by day. Gamer by night. Coder always.
------------------------------------------------
-
-Hey there! I'm a passionate Full-Stack Developer who loves turning ideas into real, working products. Whether it's crafting pixel-perfect frontends or architecting robust backends, I'm comfortable across the entire stack — and I enjoy every bit of it.
-
-I write code not just to make things work, but to make them work well. Clean architecture, readable code, and smooth user experiences are things I genuinely care about.
-
-When I'm not pushing commits, you'll find me deep in a game — because gaming isn't just a hobby, it's where I learned persistence, strategy, and the will to keep going after every failure. Traits that, honestly, make me a better developer too.
-
-* 🌍  I'm based in India
-* 🖥️  See my portfolio at [Me & Me](http://godkillersaransh.vercel.app)
-* ✉️  You can contact me at [saransh10gahoi@gmail.com](mailto:saransh10gahoi@gmail.com)
-* 🚀  I'm currently working on [Crystalfbft](http://www.crystalfbft.org/)
-* 🧠  I'm currently learning Java
-* 👥  I'm looking to collaborate on Web panel projects , python , html , node.js and much more
-* 💬  Ask me about "Wake up to reality! Nothing ever goes as planned in this cursed world. The longer you live, the more you realize that in this reality only pain, suffering and futility exist".
-
-
-### Socials
-
-<p align="left"> <a href="https://www.github.com/saransh-ops" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://discord.com/users/1338408469006651424" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" alt="Discord" title="Discord" /> </picture> </a></p>
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" alt="Vite" title="Vite" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" alt="Supabase" title="Supabase" width="36" height="36" /></a>
+<p align="center">
+  <a href="https://komarev.com/ghpvc/?username=saransh-ops">
+    <img src="https://komarev.com/ghpvc/?username=saransh-ops&label=Profile%20views&color=00FFFF&style=flat-square" alt="saransh-ops's profile views" />
+  </a>
 </p>
-<a href="https://www.github.com/saransh-ops" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/saransh-ops?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
-### Badges
 
-<b>My GitHub Stats</b>
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
 
-<a href="http://www.github.com/saransh-ops"><img src="https://github-readme-stats.vercel.app/api?username=saransh-ops&show_icons=true&hide=prs,issues,&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="saransh-ops's GitHub stats" /></a>
+## 📌 About Me
+- Hey there! I'm a passionate Full-Stack Developer who loves turning ideas into real, working products. Whether it's crafting pixel-perfect frontends or architecting robust backends, I'm comfortable across the entire stack — and I enjoy every bit of it.
+- I write code not just to make things work, but to make them work well. Clean architecture, readable code, and smooth user experiences are things I genuinely care about.
+- When I'm not pushing commits, you'll find me deep in a game — because gaming isn't just a hobby, it's where I learned persistence, strategy, and the will to keep going after every failure. Traits that, honestly, make me a better developer too.
 
-<a href="https://github.com/saransh-ops" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saransh-ops&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+
+## 🧠 My Focus Areas
+- Web Deployement
+- Python
+- Html
+- Java
+
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://github.com/saransh-ops">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=saransh-ops&cache_seconds=7200&layout=compact&theme=dracula&border_radius=10" alt="saransh-ops's GitHub Stats" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=saransh-ops&theme=dracula&hide_border=true&cache_seconds=86400" alt="saransh-ops's GitHub Streak" width="49%" />
+</p>
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=saransh-ops&theme=dracula&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Saransh Gupta's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=saransh-ops&theme=dracula&radius=10" alt="saransh-ops's Activity Graph" />
+</p>
+
+
+![Top language](https://stats.pphat.top/languages?username=saransh-ops)
+<br/>
+
+## 🔗 Connect with Me
+<p align="center">
+  <a href="mailto:saransh10gahoi@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Saransh Gupta's Email"/></a>&nbsp;&nbsp;
+  <a href="https://godkillersaransh.vercel.app"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Personal Website"/></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/light.svg" />
+  <img alt="Breakout Game" src="https://raw.githubusercontent.com/cyprieng/github-breakout/main/example/light.svg" />
+</picture>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
+</div>
+
